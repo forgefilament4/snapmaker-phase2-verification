@@ -1,0 +1,109 @@
+{
+ "bodies": [
+  {
+   "body": "base_tray",
+   "color": "#2C3E55",
+   "z_top": 2.6,
+   "volume_cm3": 21.88
+  },
+  {
+   "body": "rim",
+   "color": "#F4B75C",
+   "z_top": 8.6,
+   "volume_cm3": 6.85
+  },
+  {
+   "body": "sky",
+   "color": "#3E546E",
+   "z_top": 3.4,
+   "volume_cm3": 0.03
+  },
+  {
+   "body": "ridge_far",
+   "color": "#546A84",
+   "z_top": 4.6,
+   "volume_cm3": 3.88
+  },
+  {
+   "body": "ridge_near",
+   "color": "#344860",
+   "z_top": 5.2,
+   "volume_cm3": 4.27
+  },
+  {
+   "body": "snow",
+   "color": "#F5F7F9",
+   "z_top": 5.9,
+   "volume_cm3": 1.46
+  },
+  {
+   "body": "sun",
+   "color": "#F4B75C",
+   "z_top": 4.2,
+   "volume_cm3": 0.07
+  },
+  {
+   "body": "river",
+   "color": "#16546A",
+   "z_top": 3.6,
+   "volume_cm3": 0.34
+  },
+  {
+   "body": "bridge",
+   "color": "#F5F7F9",
+   "z_top": 4.1,
+   "volume_cm3": 0.22
+  },
+  {
+   "body": "trees",
+   "color": "#4A7A5E",
+   "z_top": 4.4,
+   "volume_cm3": 0.25
+  },
+  {
+   "body": "stone",
+   "color": "#D8C7B8",
+   "z_top": 6.4,
+   "volume_cm3": 1.4
+  },
+  {
+   "body": "dome",
+   "color": "#F4B75C",
+   "z_top": 7.8,
+   "volume_cm3": 0.07
+  },
+  {
+   "body": "towers",
+   "color": "#12122A",
+   "z_top": 7.2,
+   "volume_cm3": 5.1
+  },
+  {
+   "body": "band",
+   "color": "#12122A",
+   "z_top": 6.2,
+   "volume_cm3": 2.13
+  },
+  {
+   "body": "letters",
+   "color": "#F4B75C",
+   "z_top": 7.2,
+   "volume_cm3": 0.67
+  },
+  {
+   "body": "gold_accents",
+   "color": "#F4B75C",
+   "z_top": 7.0,
+   "volume_cm3": 0.16
+  }
+ ],
+ "combined": {
+  "volume_cm3": 48.7,
+  "bbox_mm": [
+   105.0,
+   105.0,
+   8.6
+  ],
+  "zmin": 0.0
+ }
+}
