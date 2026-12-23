@@ -1,0 +1,7 @@
+# Python 3.10+ (developed and verified on Python 3.12)
+numpy
+Pillow
+trimesh
+manifold3d
+shapely
+scikit-image
